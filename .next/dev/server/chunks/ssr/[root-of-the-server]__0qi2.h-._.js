@@ -5,25 +5,24 @@ const mod = __turbopack_context__.x("next/dist/shared/lib/no-fallback-error.exte
 
 module.exports = mod;
 }),
-"[project]/src/app/page.jsx [app-rsc] (ecmascript)", ((__turbopack_context__) => {
-"use strict";
+"[project]/src/app/page.jsx [app-rsc] (ecmascript)", ((__turbopack_context__, module, exports) => {
 
-__turbopack_context__.s([
-    "default",
-    ()=>__TURBOPACK__default__export__
-]);
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.js [app-rsc] (ecmascript)");
-;
-const Page = ()=>{
-    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        children: "Page"
-    }, void 0, false, {
-        fileName: "[project]/src/app/page.jsx",
-        lineNumber: 3,
-        columnNumber: 9
-    }, ("TURBOPACK compile-time value", void 0));
-};
-const __TURBOPACK__default__export__ = Page;
+// import Feed from '@/components/feed';
+// const Home = () => (
+//   <section className='w-full flex-center flex-col'>
+//     <h1 className='head_text text-center'>
+//       Discover & Share
+//       <br className='max-md:hidden' />
+//       <span className='orange_gradient text-center'> AI-Powered Prompts</span>
+//     </h1>
+//     <p className='desc text-center'>
+//       Promptopia is an open-source AI prompting tool for modern world to
+//       discover, create and share creative prompts
+//     </p>
+//     <Feed />
+//   </section>
+// );
+// export default Home;
 }),
 "[project]/src/app/page.jsx [app-rsc] (ecmascript, Next.js Server Component)", ((__turbopack_context__) => {
 
